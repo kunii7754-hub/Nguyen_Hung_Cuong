@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân - Nguyễn Hùng Cường</title>
+    <style>
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --accent-bg: #f0f9ff;
+            --bg: #f8fafc;
+            --text: #1e293b;
+            --muted: #475569;
+            --card: #ffffff;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background: var(--bg); color: var(--text); line-height: 1.65; }
+
+        header {
+            background: var(--card);
+            padding: 14px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 20;
+        }
+        header h2 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            white-space: nowrap;
+            letter-spacing: 0.3px;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 8px 14px;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 600;
+            font-size: 0.92rem;
+            padding: 4px 6px;
+            border-radius: 6px;
+            white-space: nowrap;
+        }
+        nav a:hover { color: var(--primary); background: var(--accent-bg); }
+
+        .hero {
+            text-align: center;
+            padding: 64px 20px;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+        .badge {
+            background: var(--card);
+            color: var(--primary-dark);
+            border: 1px solid #bae6fd;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            box-shadow: 0 2px 6px rgba(2,132,199,0.08);
+        }
+        .hero h1 { font-size: 2.2rem; margin-bottom: 12px; color: #0f172a; }
+        .hero p { font-size: 1.05rem; color: var(--muted); max-width: 680px; margin: 0 auto 24px; }
+        .btn {
+            background: var(--primary);
+            color: #fff;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: 0.25s;
+        }
+        .btn:hover { background: var(--primary-dark); }
+
+        section { padding: 56px 8%; }
+        h3.title { text-align: center; font-size: 1.65rem; margin-bottom: 32px; color: var(--primary-dark); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+
+        .card {
+            background: var(--card);
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid var(--border);
+            transition: transform 0.2s;
+        }
+        .card:hover { transform: translateY(-4px); }
+        .card.highlight {
+            border-top: 4px solid var(--primary);
+            background: linear-gradient(180deg, #f5fbff 0%, #ffffff 35%);
+        }
+        .card h4 { font-size: 1.15rem; margin-bottom: 10px; color: #0f172a; }
+        .card p { color: var(--muted); }
+
+        footer { text-align: center; padding: 24px 16px; background: #1e293b; color: #fff; margin-top: 24px; }
+        footer p { font-size: 0.95rem; }
+        footer .sub { margin-top: 6px; font-size: 0.88rem; color: #cbd5e1; }
+
+        @media (max-width: 640px) {
+            header { flex-direction: column; align-items: flex-start; padding: 12px 5%; gap: 8px; }
+            nav { width: 100%; justify-content: flex-start; gap: 6px 10px; }
+            nav a { font-size: 0.88rem; padding: 4px 6px; }
+            .hero { padding: 48px 16px; }
+            .hero h1 { font-size: 1.75rem; }
+            section { padding: 44px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>NGUYỄN HÙNG CƯỜNG</h2>
+        <nav>
+            <a href="#about">Giới thiệu</a>
+            <a href="#goals">Mục tiêu</a>
+            <a href="#skills">Kỹ năng</a>
+            <a href="#projects">Dự án</a>
+            <a href="#contact">Liên hệ</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="about">
+        <div class="badges">
+            <span class="badge">🎓 Tuyển sinh Đại học</span>
+            <span class="badge">🏆 Xin học bổng</span>
+            <span class="badge">💼 Tìm kiếm việc làm</span>
+        </div>
+        <h1>Xin chào, mình là Nguyễn Hùng Cường</h1>
+        <p>Học sinh lớp 12C1 | Hồ sơ năng lực cá nhân tổng hợp định hướng xét tuyển Đại học, hồ sơ xin học bổng và năng lực tìm kiếm việc làm, thực tập.</p>
+        <button class="btn" onclick="sayHello()">Kết nối với mình</button>
+    </div>
+
+    <section id="goals">
+        <h3 class="title">Mục tiêu trọng tâm</h3>
+        <div class="grid">
+            <div class="card highlight">
+                <h4>🎓 Tuyển sinh Đại học</h4>
+                <p>Tập trung ôn luyện vững vàng cho kỳ thi Tốt nghiệp THPT và các phương thức xét tuyển để trúng tuyển ngành học phù hợp.</p>
+            </div>
+            <div class="card highlight">
+                <h4>🏆 Xin học bổng</h4>
+                <p>Duy trì kết quả học tập tốt, phát triển sản phẩm cá nhân và tham gia hoạt động nổi bật để ứng tuyển các suất học bổng.</p>
+            </div>
+            <div class="card highlight">
+                <h4>💼 Tìm kiếm việc làm</h4>
+                <p>Chủ động trau dồi kỹ năng tin học, làm việc nhóm và khả năng tự học để tìm kiếm cơ hội thực tập hoặc công việc phù hợp.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" style="background: #f1f5f9;">
+        <h3 class="title">Kỹ năng &amp; Thế mạnh</h3>
+        <div class="grid">
+            <div class="card">
+                <h4>📚 Nền tảng học tập</h4>
+                <p>Nắm vững kiến thức các môn học chính, chủ động ôn tập và tổng hợp tài liệu phục vụ học tập và xét tuyển.</p>
+            </div>
+            <div class="card">
+                <h4>💻 Kỹ năng Tin học</h4>
+                <p>Sử dụng thành thạo tin học văn phòng, thiết kế slide thuyết trình, lập trình web cơ bản (HTML/CSS/JS) và đưa web lên GitHub Pages.</p>
+            </div>
+            <div class="card">
+                <h4>🤝 Kỹ năng làm việc &amp; Thích nghi</h4>
+                <p>Làm việc nhóm hiệu quả, quản lý thời gian tốt và nhanh chóng tiếp thu công cụ, quy trình mới trong học tập lẫn công việc.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h3 class="title">Sản phẩm &amp; Dự án tiêu biểu</h3>
+        <div class="grid">
+            <div class="card">
+                <h4>Website Portfolio Cá Nhân</h4>
+                <p>Xây dựng trang hồ sơ cá nhân bằng HTML, CSS, JavaScript, tối ưu giao diện trên điện thoại và xuất bản qua GitHub Pages.</p>
+            </div>
+            <div class="card">
+                <h4>Dự án Thực hành Tin học 12</h4>
+                <p>Thiết kế cấu trúc trang web, thanh điều hướng và bố cục hiển thị đáp ứng trên nhiều kích thước màn hình.</p>
+            </div>
+            <div class="card">
+                <h4>Mô hình Xe chạy bằng Động lượng nước</h4>
+                <p>Chế tạo khung xe từ que đè lưỡi kết hợp chai nhựa 1,5 lít, vận dụng nguyên lý bảo toàn động lượng trong Vật lý.</p>
+            </div>
+            <div class="card">
+                <h4>Poster &amp; Infographic Lịch sử - Địa lý</h4>
+                <p>Thiết kế poster và infographic trực quan tóm tắt kiến thức trọng tâm, mốc sự kiện và chủ quyền Biển đảo phục vụ học tập.</p>
+            </div>
+            <div class="card">
+                <h4>Slide Thuyết trình Khoa học Tự nhiên</h4>
+                <p>Soạn bài trình chiếu minh họa các chủ đề Vật lý, Hóa học rõ ràng, ngắn gọn, hỗ trợ thuyết trình và thảo luận nhóm trên lớp.</p>
+            </div>
+            <div class="card">
+                <h4>Bộ Đề cương &amp; Trắc nghiệm Ôn tập</h4>
+                <p>Hệ thống hóa kiến thức trọng tâm và câu hỏi luyện tập theo từng chuyên đề để ôn thi hiệu quả giai đoạn cuối cấp.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p><strong>Nguyễn Hùng Cường</strong> • Lớp 12C1 (2026 - 2027)</p>
+        <p class="sub">Email:kunii7754@gmail.com | Hồ sơ năng lực cá nhân</p>
+    </footer>
+
+    <script>
+        function sayHello() {
+            alert("Cảm ơn bạn đã ghé thăm Portfolio của Nguyễn Hùng Cường! Liên hệ qua email ở cuối trang nhé.");
+        }
+    </script>
+</body>
+</html>
